@@ -1,0 +1,8 @@
+{
+  "remoteAccepted": true,
+  "password": "<SET_A_STRONG_PASSWORD>",
+  "env": {
+    "GITHUB_PERSONAL_ACCESS_TOKEN": "<SET_YOUR_GITHUB_PAT>"
+  },
+  "hostname": "0.0.0.0"
+}

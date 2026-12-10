@@ -1,0 +1,13 @@
+# lokalne sekrety — nigdy nie commituj
+service.json
+.env
+*.env
+
+# zależności
+node_modules
+package-lock.json
+bun.lock
+
+# systemowe
+.DS_Store
+*.log
